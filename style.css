@@ -1,0 +1,61 @@
+/* RESET CSS */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* css */
+
+body{
+    
+    background-image: linear-gradient( to right, red, blue);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1{
+    font-size: 128px;
+    font-family: sans-serif;
+    font-weight: 900;
+    color: #fff;
+
+}
+
+h2{
+    font-size: 48px;
+    font-family: sans-serif;
+    font-weight: 100;
+    text-align: center;
+    color: #fff;
+}
+
+.abelha{
+        background-color: rebeccapurple;
+        color: #fff;
+        padding: 12px 20px;
+        transition: 2s;
+
+}
+
+.abelha:hover{
+    background-color: red;
+    padding: 12px 100px;
+
+}
+.nome2{
+    background-color: red;
+  transition: 2s;
+  padding: 12px 20px;
+}
+.nome2:hover{
+    background-color: yellow;
+    padding: 12px 100px;
+}
+img{
+    margin: 0;
+    display:auto;
+    height: 100px;
+    width: 100px;
+}
