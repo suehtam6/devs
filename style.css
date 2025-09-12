@@ -4,6 +4,7 @@
     padding: 0;
     box-sizing: border-box;
 }
+
 /* css */
 
 body{
@@ -14,12 +15,25 @@ body{
     justify-content: center;
     align-items: center;
 }
+main{
+
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+    
+
 
 h1{
     font-size: 128px;
     font-family: sans-serif;
     font-weight: 900;
     color: #fff;
+
+}
+h1:hover{
+    color: black;
+    transition: 2s;
 
 }
 
@@ -36,26 +50,38 @@ h2{
         color: #fff;
         padding: 12px 20px;
         transition: 2s;
+        border: solid black 3px;
 
 }
 
 .abelha:hover{
-    background-color: red;
+    background-color: floralwhite;
     padding: 12px 100px;
+    color: green;
 
 }
 .nome2{
-    background-color: red;
+  background-color: red;
   transition: 2s;
   padding: 12px 20px;
+  border: solid black 3px;
 }
 .nome2:hover{
-    background-color: yellow;
+    background-color: gold;
     padding: 12px 100px;
+    color: black;
+    
 }
-img{
-    margin: 0;
-    display:auto;
-    height: 100px;
-    width: 100px;
+.social-container{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.social-container img{
+    margin: 25px;
+    width: 150px;
+    height: 150px;
+   border-radius: 100px;
+
 }
